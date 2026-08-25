@@ -221,4 +221,10 @@ as the public API stabilizes, while endpoint safety boundaries remain explicit.
 See [CHANGELOG.md](CHANGELOG.md), [SECURITY.md](SECURITY.md), and
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Continue with PipSync
+
+The SDK can be evaluated entirely with local fake transports. When you need a
+scoped hosted API key and the current production contract, follow the
+[PipSync API quickstart](https://pipsync.io/en/api-docs?utm_source=github&utm_medium=repository&utm_campaign=developer-tools&utm_content=pipsync-sdk).
+
 Licensed under Apache-2.0. See [LICENSE](LICENSE).

@@ -6,6 +6,10 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Added a scoped hosted-API next step after local SDK evaluation.
+
 ## [0.1.0] - 2026-08-25
 
 ### Added
