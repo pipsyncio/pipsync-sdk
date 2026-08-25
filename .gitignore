@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tgz
+.coverage/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+.DS_Store
+.env
+.env.*
+!.env.example

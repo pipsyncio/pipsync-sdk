@@ -1,0 +1,53 @@
+{
+  "name": "@pipsync/sdk",
+  "version": "0.1.0",
+  "description": "Safe, typed Node.js client and webhook verification helpers for the public PipSync API.",
+  "keywords": [
+    "pipsync",
+    "sdk",
+    "trading-signals",
+    "webhooks"
+  ],
+  "license": "Apache-2.0",
+  "author": "PipSync <support@pipsync.io>",
+  "homepage": "https://github.com/pipsyncio/pipsync-sdk#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipsyncio/pipsync-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pipsyncio/pipsync-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "test:all": "npm run check && npm run test && npm run build",
+    "prepack": "npm run test:all"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

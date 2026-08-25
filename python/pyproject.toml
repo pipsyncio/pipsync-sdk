@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipsync-sdk"
+version = "0.1.0"
+description = "Safe, typed Python client and webhook verification helpers for the public PipSync API."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [
+  { name = "PipSync", email = "support@pipsync.io" }
+]
+keywords = ["pipsync", "sdk", "trading-signals", "webhooks"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/pipsyncio/pipsync-sdk"
+Documentation = "https://github.com/pipsyncio/pipsync-sdk#readme"
+Issues = "https://github.com/pipsyncio/pipsync-sdk/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pipsync = ["py.typed"]
